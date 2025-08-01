@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Backup and generated outputs
+backup_images/
+datasets/labels/
+label_annotation.csv
+
+# Virtual environment
+venv/
+.env/
