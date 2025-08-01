@@ -3,21 +3,6 @@
 This project demonstrates a **data annotation pipeline** using [Label Studio](https://labelstud.io/) and Python.  
 It converts bounding box annotations into **YOLO format** for use in object detection training.
 
-## **Folder Structure**
-Week2_Mini_Project/  
-│  
-├── datasets/  
-│ └── annotations_labelstudio.json # Sample annotation data from Label Studio  
-│  
-├── images/  
-│ └── car_01.jpg # (Sample images - keep 1-2 small images only)  
-│  
-├── main.py # Pipeline script  
-├── requirements.txt  
-├── README.md  
-└── .gitignore  
-
-
 ## **Pipeline Steps**
 1. **Backup images** (optional)
 2. **Convert Label Studio JSON → CSV** 
